@@ -1,0 +1,4 @@
+aiomqtt
+python-dotenv
+numpy
+pandas
